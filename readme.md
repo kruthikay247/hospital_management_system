@@ -32,4 +32,6 @@ A Hospital Management System developed using Python, Flask, HTML, CSS and JavaSc
    py app.py
 
 ## Author
-Your Name
+KRUTHIKA Y   1CD24CS125
+PALLAVI S UNDI   1CD24CS176
+
