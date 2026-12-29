@@ -8,6 +8,7 @@ from werkzeug.security import check_password_hash
 import os
 from datetime import timedelta
 from flask_wtf.csrf import CSRFProtect
+from dotenv import load_dotenv
 
 app = Flask(__name__)
 csrf = CSRFProtect(app)
